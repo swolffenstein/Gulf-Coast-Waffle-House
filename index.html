@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b3f">
+<title>The Gulf Coast Waffle House Run</title>
+<style>
+:root{--navy:#102b3f;--blue:#176b87;--cream:#fff8e9;--gold:#f4b942;--red:#c84b3c;--ink:#182832;--muted:#60717a;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+.hero{min-height:460px;color:white;background:linear-gradient(110deg,rgba(9,31,46,.92),rgba(9,31,46,.48)),linear-gradient(0deg,#102b3f,#176b87);padding:28px max(6vw,22px) 60px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:2px solid rgba(255,255,255,.15);border-radius:50%;right:-90px;bottom:-210px;box-shadow:0 0 0 35px rgba(255,255,255,.05),0 0 0 75px rgba(255,255,255,.04)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:20px;position:relative;z-index:1}.brand{font-weight:900;letter-spacing:1.5px}.navlinks{display:flex;gap:22px}.navlinks a{color:white;text-decoration:none;font-size:.9rem}
+.hero-content{max-width:850px;margin:86px auto 0;position:relative;z-index:1}.eyebrow{color:#ffd477;font-size:.78rem;font-weight:800;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(2.8rem,7vw,5.7rem);line-height:.98;letter-spacing:-3px;margin:16px 0}.hero h1 span{color:#ffd477}.hero p{font-size:1.15rem;max-width:620px;color:#e8f2f4}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 19px;border-radius:8px;text-decoration:none;font-weight:800;background:var(--gold);color:#192a31}.btn.secondary{background:transparent;border:1px solid rgba(255,255,255,.65);color:white}
+main{max-width:1100px;margin:auto;padding:0 22px 70px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-32px;position:relative;z-index:2}.stat{background:white;border-radius:12px;padding:20px;box-shadow:0 8px 28px #102b3f12}.stat strong{display:block;font-size:1.6rem;color:var(--blue)}.stat small{color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px}
+section{padding-top:58px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.section-head h2{font-size:2rem;letter-spacing:-1px;margin:0;color:var(--navy)}.section-head p{margin:4px 0 0;color:var(--muted)}
+.route-panel{background:#e8f1f1;border:1px solid #d4e2e2;border-radius:16px;padding:24px}.route-line{display:grid;grid-template-columns:42px 1fr;gap:14px}.route-line+.route-line{margin-top:18px}.number{height:36px;width:36px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;font-weight:900}.route-line h3{margin:0 0 3px}.route-line p{margin:0;color:var(--muted)}.route-link{margin-top:22px;display:inline-block;color:var(--blue);font-weight:800}
+.stops{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.stop{background:white;border-radius:14px;overflow:hidden;box-shadow:0 7px 24px #102b3f10;border:1px solid #e9e3d7}.stop-top{background:var(--navy);color:white;padding:17px 20px;display:flex;justify-content:space-between;align-items:center}.stop-top span{color:#ffd477;font-size:.78rem;font-weight:800;letter-spacing:1px}.stop-body{padding:20px}.stop h3{font-size:1.35rem;margin:0 0 7px}.address{color:var(--muted);margin:0 0 12px}.phone{font-weight:800;color:var(--blue);text-decoration:none}.stop-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.stop-actions a{font-size:.9rem;font-weight:800;color:var(--blue)}.check{display:flex;gap:9px;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid #eee}.check input{width:19px;height:19px;accent-color:#176b87}.check label{font-weight:800}
+.progress-wrap{margin:18px 0 0}.progress-label{display:flex;justify-content:space-between;font-size:.9rem;font-weight:800}.bar{height:10px;background:#e3e8e6;border-radius:10px;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+.tip{margin-top:24px;background:#fff1ce;border-left:5px solid var(--gold);padding:17px 20px;border-radius:8px}.footer{background:var(--navy);color:#dce9ed;text-align:center;padding:32px 20px}.footer strong{color:#ffd477}.fine{font-size:.83rem;color:var(--muted)}
+@media(max-width:700px){.navlinks{gap:12px}.navlinks a{font-size:.8rem}.hero-content{margin-top:70px}.stats{grid-template-columns:1fr}.stops{grid-template-columns:1fr}.section-head{display:block}.hero h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<header class="hero">
+<nav><div class="brand">🍳 THE WAFFLE RUN</div><div class="navlinks"><a href="#route">Route</a><a href="#stops">Four stops</a><a href="#checklist">Checklist</a></div></nav>
+<div class="hero-content">
+<div class="eyebrow">Mississippi Gulf Coast · One delicious coastal run</div>
+<h1>Four stops.<br><span>One waffle</span>-powered run.</h1>
+<p>Run from Gulfport into Biloxi, stopping at four classic Waffle House locations along the coast. Bring your appetite—and don't skip the hash browns.</p>
+<div class="actions"><a class="btn" href="#stops">Explore the stops ↓</a><a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/612+Beach+Dr,+Gulfport,+MS+39507/2428+Beach+Blvd,+Biloxi,+MS+39531/1938+Beach+Blvd,+Biloxi,+MS+39531/1759+Beach+Blvd,+Biloxi,+MS+39531/data=!4m2!4m1!3e2">Open running route ↗</a></div>
+</div>
+</header>
+<main>
+<div class="stats">
+<div class="stat"><strong>4</strong><small>Waffle House stops</small></div>
+<div class="stat"><strong>6.3 mi</strong><small>Approx. running distance</small></div>
+<div class="stat"><strong>Run it your way</strong><small>Time depends on your pace</small></div>
+</div>
+<section id="route">
+<div class="section-head"><div><h2>The coastal route</h2><p>Follow the stops in this order, running from Gulfport east into Biloxi.</p></div></div>
+<div class="route-panel">
+<div class="route-line"><div class="number">1</div><div><h3>Gulfport starting line</h3><p>612 Beach Drive · Waffle House #199</p></div></div>
+<div class="route-line"><div class="number">2</div><div><h3>Biloxi stop one</h3><p>2428 Beach Boulevard · Waffle House #1159</p></div></div>
+<div class="route-line"><div class="number">3</div><div><h3>Biloxi stop two</h3><p>1938 Beach Boulevard · Waffle House #232</p></div></div>
+<div class="route-line"><div class="number">4</div><div><h3>Biloxi finish line</h3><p>1759 Beach Boulevard · Waffle House #1084</p></div></div>
+<a class="route-link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/612+Beach+Dr,+Gulfport,+MS+39507/2428+Beach+Blvd,+Biloxi,+MS+39531/1938+Beach+Blvd,+Biloxi,+MS+39531/1759+Beach+Blvd,+Biloxi,+MS+39531/data=!4m2!4m1!3e2">Open walking directions in Google Maps ↗</a>
+</div>
+<p class="fine">*The route is approximately 6.3 miles. Your total run time depends on your pace and how long you spend at each Waffle House. Use the walking route to preview the course, and check sidewalks, crossings, and current conditions before heading out.</p>
+</section>
+<section id="stops">
+<div class="section-head"><div><h2>Four stops. Four chances to refuel.</h2><p>Check in at every Waffle House as you go.</p></div></div>
+<div class="stops">
+<article class="stop"><div class="stop-top"><span>STOP 01 · THE START</span><b>GULFPORT</b></div><div class="stop-body"><h3>Waffle House #199</h3><p class="address">612 Beach Dr, Gulfport, MS 39507</p><a class="phone" href="tel:+12288967648">(228) 896-7648</a><div class="stop-actions"><a target="_blank" rel="noopener" href="https://locations.wafflehouse.com/gulfport-ms-199/">Official location ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=612+Beach+Dr+Gulfport+MS+39507">Map ↗</a></div><div class="check"><input type="checkbox" id="s1"><label for="s1">Stop 1 complete — ate here!</label></div></div></article>
+<article class="stop"><div class="stop-top"><span>STOP 02</span><b>BILOXI</b></div><div class="stop-body"><h3>Waffle House #1159</h3><p class="address">2428 Beach Blvd, Biloxi, MS 39531</p><a class="phone" href="tel:+12283853396">(228) 385-3396</a><div class="stop-actions"><a target="_blank" rel="noopener" href="https://locations.wafflehouse.com/biloxibeach-ms-1159/">Official location ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2428+Beach+Blvd+Biloxi+MS+39531">Map ↗</a></div><div class="check"><input type="checkbox" id="s2"><label for="s2">Stop 2 complete — ate here!</label></div></div></article>
+<article class="stop"><div class="stop-top"><span>STOP 03</span><b>BILOXI</b></div><div class="stop-body"><h3>Waffle House #232</h3><p class="address">1938 Beach Blvd, Biloxi, MS 39531</p><a class="phone" href="tel:+12283852808">(228) 385-2808</a><div class="stop-actions"><a target="_blank" rel="noopener" href="https://locations.wafflehouse.com/biloxi-ms-232/">Official location ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1938+Beach+Blvd+Biloxi+MS+39531">Map ↗</a></div><div class="check"><input type="checkbox" id="s3"><label for="s3">Stop 3 complete — ate here!</label></div></div></article>
+<article class="stop"><div class="stop-top"><span>STOP 04 · THE FINISH</span><b>BILOXI</b></div><div class="stop-body"><h3>Waffle House #1084</h3><p class="address">1759 Beach Blvd, Biloxi, MS 39531</p><a class="phone" href="tel:+12284369812">(228) 436-9812</a><div class="stop-actions"><a target="_blank" rel="noopener" href="https://locations.wafflehouse.com/biloxi-ms-1084/">Official location ↗</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=1759+Beach+Blvd+Biloxi+MS+39531">Map ↗</a></div><div class="check"><input type="checkbox" id="s4"><label for="s4">Stop 4 complete — finished the run!</label></div></div></article>
+</div>
+</section>
+<section id="checklist">
+<div class="section-head"><div><h2>Your Waffle Run scorecard</h2><p>Keep track of your progress as you eat your way down the coast.</p></div></div>
+<div class="route-panel"><div class="progress-label"><span id="progressText">0 of 4 stops completed</span><span id="progressPct">0%</span></div><div class="bar"><span id="progressBar"></span></div><div class="tip"><strong>Runner's challenge:</strong> Try something different at every stop. Waffle at stop one, hash browns at stop two, a breakfast melt at stop three, and your favorite repeat order at the finish.</div></div>
+</section>
+</main>
+<footer class="footer"><strong>THE GULF COAST WAFFLE HOUSE RUN</strong><br>Gulfport → Biloxi · Mississippi · Run, refuel, repeat<br><span class="fine" style="color:#b7cbd2">Restaurant details and hours can change. Confirm with each location before traveling.</span></footer>
+<script>
+const boxes=[...document.querySelectorAll('.check input')];
+function update(){let n=boxes.filter(b=>b.checked).length;document.getElementById('progressText').textContent=`${n} of 4 stops completed`;document.getElementById('progressPct').textContent=`${n*25}%`;document.getElementById('progressBar').style.width=`${n*25}%`;boxes.forEach((b,i)=>{try{localStorage.setItem('waffle-run-stop-'+i,b.checked?'1':'0')}catch(e){}})}
+boxes.forEach((b,i)=>{try{b.checked=localStorage.getItem('waffle-run-stop-'+i)==='1'}catch(e){}b.addEventListener('change',update)});update();
+</script>
+</body>
+</html>
